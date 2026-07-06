@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+        td{
+            border: 2px solid blueviolet;
+            padding:3px 10px ;
+        }
+        th{
+            background-color: antiquewhite;
+            /* border: 2px solid blueviolet; */
+        }
+        tfoot td{
+            text-align: center;
+            font-size: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <table>
+            <caption>data for cartoon lover</caption>
+            <thead>
+                <tr>
+                    <th>name</th>
+                    <th>possition</th>
+                    <th>email</th>
+                </tr>
+            </thead>
+                <tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">some hind cartoon shinchan,doremon,oggey</td>
+                        </tr>
+                    </tfoot>
+                    <tr>
+                        <td>oggey</td>
+                        <td>anime</td>
+                        <td>oggey@cn.com</td>
+                    </tr>
+                    <tr>
+                        <td>doremon</td>
+                        <td>anime</td>
+                        <td>nobita@doremon.com</td>
+                    </tr>
+                    <tr>
+                        <td>shinchan</td>
+                        <td>anime</td>
+                        <td>shinchan@shiro.com</td>
+                    </tr>
+                </tbody>
+        </table>
+    </main>
+    <ul>
+        <li>table: table</li>
+        <li>table head: thead</li>
+        <li>table body: tbody</li>
+        <li>table row: tr</li>
+        <li>table data: td</li>
+        <li>table header: th</li>
+        <li>table footer: tfoot</li>
+    </ul>
+</body>
+</html>
